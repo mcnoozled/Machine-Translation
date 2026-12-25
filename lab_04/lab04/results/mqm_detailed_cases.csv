@@ -1,0 +1,11 @@
+segment_id,system,error_type,severity,source,mt,correction,rationale,teaching_note
+s001,nllb,Accuracy/Mistranslation,critical,William Harvey’s discovery of the circulation of blood,открытие крови Уильямом Харви,открытие Уильямом Гарвеем кровообращения,critical: ложный исторический факт,"Проверять, не выпало ли главное слово термина"
+s004,llm,Accuracy/Mistranslation,critical,applied his ear directly to the chest,прикладывал свой слуховой аппарат непосредственно к груди,прикладывал ухо непосредственно к грудной клетке,"critical: в античности слуховых аппаратов не было, факт ложный",Гладкий перевод LLM тоже требует вычитки
+s008,marian,Terminology,critical,angina pectoris,ангины Пекторис,стенокардии,critical: подмена заболевания (правило 5.2),Ложный друг переводчика: angina
+s009,marian,Terminology,critical,ventricular hypertrophy,желудочно-кишечной гипертрофии,гипертрофии желудочков,critical: подмена органа (правило для терминов),ventricle и stomach по-русски похожи
+s010,nllb,Accuracy/Mistranslation,critical,Biventricular pacing,Бивентрикулярное прогрессирование,Бивентрикулярная стимуляция,critical: вмешательство заменено на ухудшение болезни,Многозначность pacing
+s012,nllb,Terminology,critical,IHD is the leading cause of death,СНГ является главной причиной смерти,ИБС является ведущей причиной смерти,critical: название заболевания подменено,Аббревиатуры проверять отдельно
+s005,marian,Accuracy/Omission,major,and the anatomic basis for the conduction system confirmed,и анатомическая основа системы проведения.,а анатомическую основу проводящей системы — подтвердить,"major: утверждение потеряно, фраза не закончена",Проверять наличие всех сказуемых
+s002,llm,Terminology,major,Pulsus alternans,Пульсальную альтернацию,Альтернирующий пульс,"major: термина не существует, понять трудно",Латинские термины сверять по словарю
+s009,nllb,Linguistic/Grammar,minor,the major cause,главным причиной,главной причиной,minor: смысл понятен,Согласование в роде
+s011,llm,Audience appropriateness,minor,Cardiovascular diseases (CVDs),заболевания (CVDs),заболевания (ССЗ),minor: смысл не меняется,Аббревиатуры адаптируются для русского читателя

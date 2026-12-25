@@ -1,0 +1,4 @@
+system,seconds,words,hours,wph,segments,edited
+marian,617,165,0.1714,963.0,6,6
+nllb,487,165,0.1353,1220.0,6,6
+llm,494,165,0.1372,1202.0,6,6

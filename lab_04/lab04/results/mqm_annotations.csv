@@ -1,0 +1,77 @@
+segment_id,system,error_type,severity,span,comment
+s001,marian,Accuracy/Mistranslation,major,Харвисом,Фамилия Harvey искажена; нужно «Гарвеем»
+s001,marian,Terminology,major,циркуляции крови,circulation of blood по глоссарию «кровообращение»
+s001,marian,Style,minor,хорошим местом для начала,Калька; нужно «хорошей отправной точкой»
+s001,marian,Linguistic/Spelling,minor,сердечно - сосудистой,Лишние пробелы у дефиса
+s001,nllb,Accuracy/Mistranslation,critical,открытие крови,Потеряно «кровообращение»: Гарвей якобы открыл кровь
+s001,nllb,Style,minor,хорошим местом для начала,Калька; нужно «хорошей отправной точкой»
+s001,llm,Linguistic/Spelling,minor,Харвея,Принятое написание: «Гарвей»
+s001,llm,Linguistic/Grammar,minor,открытие Уильяма Харвея кровообращения,Нужно «открытие Уильямом Гарвеем кровообращения»
+s001,llm,Accuracy/Mistranslation,minor,кардиологии,cardiovascular medicine сужено до кардиологии
+s002,marian,Terminology,major,альтернан пульса,Нужно «альтернирующий пульс»
+s002,marian,Linguistic/Spelling,minor,Лудвиг,Принято «Людвиг»
+s002,marian,Linguistic/Spelling,minor,Куссмаул,Принято «Куссмауль»
+s002,marian,Accuracy/Mistranslation,major,постепенно,"transiently: «временно», а не «постепенно»"
+s002,marian,Accuracy/Mistranslation,major,при вдохновении,inspiration здесь «вдох»
+s002,marian,Terminology,minor,сердечные звуки,Принятый термин: «тоны сердца»
+s002,nllb,Terminology,major,Pulsus alternans,Термин не переведён: «альтернирующий пульс»
+s002,nllb,Linguistic/Spelling,minor,Траубом,"Нужно «Траубе», фамилия не склоняется"
+s002,nllb,Linguistic/Spelling,minor,Кусмаул,Принято «Куссмауль»
+s002,nllb,Terminology,major,парадоксальный импульс,"pulse здесь «пульс», не «импульс»"
+s002,nllb,Accuracy/Mistranslation,major,при вдохновении,inspiration здесь «вдох»
+s002,nllb,Terminology,minor,звуки сердца,Принятый термин: «тоны сердца»
+s002,llm,Terminology,major,Пульсальную альтернацию,Несуществующий термин; нужно «альтернирующий пульс»
+s002,llm,Accuracy/Mistranslation,minor,даже если,"even though: «хотя», а не условие «даже если»"
+s003,marian,Terminology,major,джугуловой венозной волны,Нужно «яремного венозного пульса»
+s003,nllb,Terminology,major,юголярных венозных волн,Нужно «яремного венозного пульса»
+s003,nllb,Linguistic/Grammar,minor,Пьер-Карлом,Склоняются обе части: «Пьером-Карлом»
+s003,nllb,Linguistic/Spelling,minor,Потаном,Принято «Потен»
+s003,llm,Linguistic/Spelling,minor,Потаном,Принято «Потен»
+s004,marian,Accuracy/Mistranslation,minor,bc,Не переведено «до н. э.»
+s004,marian,Terminology,major,аускулирование,Нужно «аускультация»
+s004,marian,Accuracy/Mistranslation,major,придав ему ухо,Бессмыслица; нужно «прикладывая ухо»
+s004,nllb,Linguistic/Spelling,minor,Оскультация,Орфография: «аускультация»
+s004,nllb,Style,minor,была впервые практикована,Неестественный оборот
+s004,nllb,Style,minor,применял свое ухо,Нужно «прикладывал ухо»
+s004,llm,Accuracy/Mistranslation,critical,слуховой аппарат,ear превращено в слуховой аппарат: ложный исторический факт
+s005,marian,Accuracy/Omission,major,,Потеряно confirmed: вторая часть фразы без сказуемого
+s005,marian,Terminology,minor,системы проведения,Нужно «проводящей системы»
+s005,nllb,Linguistic/Grammar,minor,электрокардиограмма,Падеж: «с помощью электрокардиограммы»
+s005,nllb,Terminology,minor,активизацию,Нужно «активацию»
+s005,nllb,Terminology,major,системы провода,conduction system: «проводящая система сердца»
+s006,marian,Style,minor,Это был импульс,Калька конструкции It was the impetus
+s006,marian,Accuracy/Mistranslation,major,врожденного сердца,Речь о врождённых пороках сердца
+s006,marian,Terminology,minor,ревматического митрального заболевания,Нужно «ревматического поражения митрального клапана»
+s006,marian,Accuracy/Mistranslation,major,привел к катетеризации сердца из физиологической лаборатории,brought out of: вывел катетеризацию из лаборатории
+s006,nllb,Style,minor,Это был импульс,Калька конструкции It was the impetus
+s006,nllb,Terminology,minor,ревматической митральной болезни,Нужно «ревматического поражения митрального клапана»
+s006,nllb,Accuracy/Mistranslation,major,привело к катетеризации сердца из лаборатории физиологии,brought out of: вывело катетеризацию из лаборатории
+s006,llm,Style,minor,побудившим катетеризацию сердца выйти,Неестественное олицетворение
+s007,marian,Accuracy/Mistranslation,minor,классический рассказ,account здесь «описание»
+s007,marian,Accuracy/Mistranslation,major,оценки,appreciation здесь «понимание»
+s007,marian,Terminology,major,заболевания коронарной артерии,По глоссарию «ишемическая болезнь сердца»
+s007,marian,Terminology,minor,миокардической ишемии,Нужно «ишемии миокарда»
+s007,nllb,Accuracy/Mistranslation,minor,классический рассказ,account здесь «описание»
+s007,nllb,Terminology,major,болезней коронарной артерии,По глоссарию «ишемическая болезнь сердца»
+s007,llm,Terminology,minor,миокардиальной ишемии,Принято «ишемии миокарда»
+s008,marian,Terminology,critical,ангины Пекторис,«Ангина» — другое заболевание; нужно «стенокардия»
+s008,marian,Accuracy/Omission,minor,не была принята,Потеряно readily
+s008,nllb,Terminology,critical,ангины груди,«Ангина» — другое заболевание; нужно «стенокардия»
+s008,nllb,Accuracy/Omission,minor,не была принята,Потеряно readily
+s008,llm,Style,minor,не принималась легко,Калька; нужно «долго не получала признания»
+s009,marian,Accuracy/Omission,major,основной причиной был,Потеряно was thought: предположение стало фактом
+s009,marian,Accuracy/Mistranslation,major,он считал роль,considered the role: «рассматривал роль»
+s009,marian,Terminology,critical,желудочно-кишечной гипертрофии,"ventricular — «желудочков», не ЖКТ"
+s009,marian,Terminology,major,дилаты,Несуществующее слово: «дилатации»
+s009,marian,Accuracy/Mistranslation,major,семейных происшествий,familial occurrence: «семейные случаи»
+s009,nllb,Linguistic/Grammar,minor,главным причиной,Согласование: «главной причиной»
+s009,nllb,Terminology,critical,расширения желудка,Дилатация желудочков превращена в расширение желудка
+s009,nllb,Style,minor,семейного возникновения,Калька; нужно «семейные случаи»
+s009,llm,Style,minor,семейного возникновения,Калька; нужно «семейные случаи»
+s010,marian,Terminology,major,пасинг,pacing: «стимуляция»
+s010,marian,Terminology,critical,левой желудочно-кишечной дисфункцией,Дисфункция левого желудочка превращена в патологию ЖКТ
+s010,nllb,Accuracy/Mistranslation,critical,прогрессирование,pacing (стимуляция) заменено на прогрессирование
+s010,nllb,Terminology,critical,левой желудочной дисфункцией,«Желудочная» вместо «левого желудочка»
+s011,llm,Audience appropriateness,minor,CVDs,Английская аббревиатура в русском тексте; нужно «ССЗ»
+s012,marian,Terminology,major,ИХД,Принятая аббревиатура: «ИБС»
+s012,nllb,Terminology,critical,СНГ,IHD заменено на «СНГ»: заболевание исчезло из фразы
